@@ -1,5 +1,4 @@
 # Tenant Ledger Support API
 - Build: `docker build -t tenant-ledger-support .`
-- Run (Swagger at `http://localhost:8000/`): `docker run --rm -p 8000:8000 tenant-ledger-support`
-- Smoke check: `curl http://localhost:8000/api/v1/firms/northbridge-advisory/clients/clt_7f3a2e/support-summary`
-- Tests: No automated test suite is included yet.
+- Run (Swagger at `http://localhost:8000/`): `docker run -d -t -p 8000:8000 --name tenant-ledger-support tenant-ledger-support`
+- Tests: Use `northbridge-advisory` for the firm_id & `clt_7f3a2e` for the client_reference.
