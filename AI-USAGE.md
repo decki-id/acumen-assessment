@@ -45,3 +45,4 @@ I would implement a minimal support lookup endpoint that returns only a client's
    - I want the Swagger documentation to be placed on the root path (check `D:\rvt\repo\members-v2-be` for a reference).
    - Implement the most recommended approach for an API service development using FastAPI.
 3. Ask me if there are any ambiguous tasks, and if it's clear, ask for my confirmation to proceed.
+4. Clarification: Define a minimal in-memory example.
